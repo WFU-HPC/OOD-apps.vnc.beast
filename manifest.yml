@@ -1,0 +1,14 @@
+---
+name: BEAST X
+category: Interactive Apps
+subcategory: "03. Biology, Biostatistics, and Genomics"
+role: batch_connect
+description: |
+  BEAST X is a cross-platform program for Bayesian analysis of molecular
+  sequences using MCMC. It is entirely orientated towards rooted,
+  time-measured phylogenies inferred using strict or relaxed molecular clock
+  models. It can be used as a method of reconstructing phylogenies but is also
+  a framework for testing evolutionary hypotheses without conditioning on a
+  single tree topology.
+tile:
+  sub_caption: ""
